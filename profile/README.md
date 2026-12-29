@@ -1,6 +1,6 @@
 <div align="center">
   <a href="https://ebtekarai.ir" target="_blank">
-    <img src="https://raw.githubusercontent.com/ebtekar-ai/.github/main/profile/banner.jpg" alt="Ebtekar AI" width="100%" />
+    <img src="https://github.com/ebtekar-ai/.github/blob/main/profile/banner.jpg?raw=true" alt="Ebtekar AI" width="100%" />
   </a>
 
   <h1>Ebtekar AI &nbsp;|&nbsp; هوش مصنوعی ابتکار</h1>
